@@ -1,0 +1,20 @@
+{
+  "name": "dvc_ssh",
+  "package": "dvc-ssh",
+  "version": "1.0.0",
+  "title": "مكتبة dvc_ssh — مكتبة dvc_ssh للغة APL للغة APL",
+  "description": "مكتبة dvc_ssh للغة APL. كلمات عربية للغة APL تلف حزمة dvc_ssh.",
+  "entry": "dvc_ssh_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "dvc-ssh"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "dvc_ssh"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-dvc_ssh"
+}
